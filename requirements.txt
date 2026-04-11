@@ -1,0 +1,8 @@
+django
+drf-spectacular
+djangorestframework
+djangorestframework-simplejwt
+
+celery
+python-dotenv
+pycryptodome
