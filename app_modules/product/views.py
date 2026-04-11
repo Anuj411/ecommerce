@@ -102,7 +102,7 @@ class BulkInsertProductsView(APIView):
         serializer.is_valid(raise_exception=True)
 
         products = serializer.validated_data["products"]
-        task = bulk_insert_products(products)
+        task = bulk_insert_products.delay(products)
 
         return Response({"task_id": task.id, "status": "Queue"}, status=status.HTTP_201_CREATED)
 

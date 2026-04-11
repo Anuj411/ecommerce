@@ -8,7 +8,7 @@ def bulk_insert_products(self, product_data: list):
     try:
         products = [
             Product(
-                title=item["title"], description=item["description"], price=item["price"], category_id=item["category"]
+                title=item["title"], description=item["description"], price=item["price"], category=item["category"]
             )
             for item in product_data
         ]
